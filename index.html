@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+<title>Sameer Maurya — Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Inter:wght@300;400;500&family=Space+Mono&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ── LOADER ──────────────────────────── -->
+<div id="loader">
+  <div class="ld-bg-noise"></div>
+  <div class="ld-center">
+    <div class="ld-kicker">Sameer Maurya</div>
+    <div class="ld-title">
+      <span class="ld-line"><span>Developer</span></span>
+      <span class="ld-line"><span>&amp; Builder</span></span>
+    </div>
+    <div class="ld-progress-wrap">
+      <div class="ld-track"><div class="ld-fill" id="ld-fill"></div></div>
+      <div class="ld-meta">
+        <span class="ld-label">Loading Experience</span>
+        <span class="ld-percent" id="ld-label">0%</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── CURSOR ──────────────────────────── -->
+<div id="cur"></div>
+<div id="cur-aura"></div>
+
+<!-- ── NAV ─────────────────────────────── -->
+<nav id="nav">
+  <div class="nav-logo">Sameer.</div>
+  <div class="nav-right">
+    <a href="#about" class="nav-link">About</a>
+    <a href="#projects" class="nav-link">Work</a>
+    <a href="#contact" class="nav-link">Contact</a>
+    <div class="nav-menu" id="navMenu">
+      <div class="nm-line"></div>
+      <div class="nm-line"></div>
+      <div class="nm-line"></div>
+    </div>
+  </div>
+</nav>
+
+<!-- ── FULLSCREEN MENU ──────────────────── -->
+<div id="menu-overlay">
+  <a href="#about" class="mo-link">About</a>
+  <a href="#projects" class="mo-link">Work</a>
+  <a href="#profiles" class="mo-link">Profiles</a>
+  <a href="#contact" class="mo-link">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="panel" id="hero">
+  <canvas id="hero-canvas"></canvas>
+
+  <div class="hero-headline">
+    <div class="hero-pre" id="hero-pre">B.Tech 1st Year &nbsp;·&nbsp; Developer &nbsp;·&nbsp; Builder</div>
+    <h1 class="hero-h1">
+      <span class="line" id="hl1">The</span>
+      <span class="line italic" id="hl2">art of</span>
+      <span class="line outline" id="hl3">building</span>
+      <span class="line" id="hl4">things.</span>
+    </h1>
+  </div>
+
+  <div class="badge-wrap" id="badge-wrap">
+    <div class="badge" id="heroBadge">
+      <svg class="badge-circle" viewBox="0 0 130 130">
+        <defs>
+          <path id="bp" d="M 65,65 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0"/>
+        </defs>
+        <text><textPath href="#bp">SCROLL TO EXPLORE · SAMEER MAURYA · </textPath></text>
+      </svg>
+      <div class="badge-dot">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2">
+          <path d="M7 17L17 7M7 7h10v10"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint" id="scroll-hint">
+    <div class="sh-bar"></div>
+    Scroll
+  </div>
+</section>
+
+<div class="hr-div"></div>
+
+<!-- ABOUT -->
+<section class="panel" id="about">
+  <div class="chapter-label">01 — About</div>
+  <div class="about-grid">
+    <div class="about-left">
+      <h2 class="big-q rv">
+        Code is how I<br/>
+        <em>tell</em> my<br/>
+        <span class="stroke">story.</span>
+      </h2>
+      <p class="about-body rv">
+        I'm <strong>Sameer Maurya</strong> — a <strong>B.Tech 1st year</strong> student who builds things on the web. I don't just write code; I craft experiences that feel alive.
+      </p>
+      <p class="about-body rv">
+        Right now I'm deep in <strong>DSA on LeetCode</strong>, learning new frameworks, and shipping real projects that push what I know. Every project is a new chapter.
+      </p>
+      <div class="tag-row rv">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">C</span>
+        <span class="tag">C++</span>
+        <span class="tag">JAVA</span>
+        <span class="tag">SQL/NoSQL(Basics)</span>
+        <span class="tag">DSA</span>
+      </div>
+    </div>
+
+    <div class="about-stats">
+      <div class="stat-item rv">
+        <div class="stat-num" data-target="3">0<sup>+</sup></div>
+        <div class="stat-desc">Live projects shipped and running in the wild</div>
+      </div>
+      <div class="stat-item rv">
+        <div class="stat-num" data-target="1">0</div>
+        <div class="stat-desc">Year into B.Tech — just getting started</div>
+      </div>
+      <div class="stat-item rv">
+        <div class="stat-num" data-target="100">0<sup>%</sup></div>
+        <div class="stat-desc">Committed to learning and building every single day</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hr-div"></div>
+
+<!-- WORK INTRO -->
+<section class="panel" id="work-intro">
+  <div class="chapter-label" style="mix-blend-mode:multiply;color:rgba(245,242,236,.4)">02 — Work</div>
+  <div>
+    <p class="wi-sub rv">Selected projects</p>
+    <h2 class="wi-big rv">Things I've<br/><em>built.</em></h2>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<div id="projects">
+
+  <div class="proj-panel pb1">
+    <div class="proj-visual">
+      <div class="proj-visual-inner">PYQ</div>
+      <div class="project-art">
+        <div class="art-stage pyq-art">
+          <div class="art-glow" style="background:radial-gradient(circle, rgba(200,169,110,.22), transparent 70%)"></div>
+          <div class="art-grid"></div>
+          <div class="pyq-shell">
+            <div class="pyq-sheet"></div>
+            <div class="pyq-chip">ARCHIVE</div>
+            <div class="floating-card pyq-card-1"></div>
+            <div class="floating-card pyq-card-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="proj-info">
+      <div class="proj-num rv">Project — 01</div>
+      <h3 class="proj-name rv">Govt Exam<br/>PYQs</h3>
+      <p class="proj-desc rv">
+        A curated platform of Previous Year Questions for government exams. Organised, fast, and built for serious prep — no noise, just questions.
+      </p>
+      <div class="proj-tags rv">
+        <span class="proj-tag">HTML</span>
+        <span class="proj-tag">CSS</span>
+        <span class="proj-tag">JavaScript</span>
+        <span class="proj-tag">Vercel</span>
+      </div>
+      <a href="https://govt-exam-pyqs.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-btn rv">
+        View Live
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M7 17L17 7M7 7h10v10"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="proj-panel pb2">
+    <div class="proj-info" style="border-left:none;border-right:1px solid var(--border)">
+      <div class="proj-num rv">Project — 02</div>
+      <h3 class="proj-name rv">Quiz &amp;<br/>Assessment</h3>
+      <p class="proj-desc rv">
+        Interactive quizzes with live scoring and instant feedback. Test yourself, track your knowledge, repeat. Built for focus, not distraction.
+      </p>
+      <div class="proj-tags rv">
+        <span class="proj-tag">HTML</span>
+        <span class="proj-tag">CSS</span>
+        <span class="proj-tag">JavaScript</span>
+        <span class="proj-tag">GitHub Pages</span>
+      </div>
+      <a href="https://sameermaurya29.github.io/Quiz-and-Assesment/" target="_blank" rel="noopener noreferrer" class="proj-btn rv">
+        View Live
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M7 17L17 7M7 7h10v10"/>
+        </svg>
+      </a>
+    </div>
+    <div class="proj-visual">
+      <div class="proj-visual-inner">QIZ</div>
+      <div class="project-art">
+        <div class="art-stage quiz-art">
+          <div class="art-glow" style="background:radial-gradient(circle, rgba(230,60,47,.20), transparent 70%)"></div>
+          <div class="art-grid"></div>
+          <div class="quiz-shell">
+            <div class="quiz-ring"></div>
+            <div class="quiz-core"></div>
+            <div class="quiz-bar b1"></div>
+            <div class="quiz-bar b2"></div>
+            <div class="quiz-bar b3"></div>
+            <div class="quiz-score"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="proj-panel pb3">
+    <div class="proj-visual">
+      <div class="proj-visual-inner">ART</div>
+      <div class="project-art">
+        <div class="art-stage flower-art">
+          <div class="art-glow" style="background:radial-gradient(circle, rgba(58,122,106,.18), transparent 70%)"></div>
+          <div class="art-grid"></div>
+          <div class="flower-shell">
+            <div class="flower-orbit"></div>
+            <div class="petal p1"></div>
+            <div class="petal p2"></div>
+            <div class="petal p3"></div>
+            <div class="petal p4"></div>
+            <div class="petal p5"></div>
+            <div class="petal p6"></div>
+            <div class="petal p7"></div>
+            <div class="petal p8"></div>
+            <div class="flower-center"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="proj-info">
+      <div class="proj-num rv">Project — 03</div>
+      <h3 class="proj-name rv">Blooming<br/>Petals</h3>
+      <p class="proj-desc rv">
+        Generative flower animations drawn entirely on the Canvas API. No libraries — just maths, pixels, and patience. Pure creative coding.
+      </p>
+      <div class="proj-tags rv">
+        <span class="proj-tag">HTML</span>
+        <span class="proj-tag">CSS</span>
+        <span class="proj-tag">Canvas API</span>
+        <span class="proj-tag">Animation</span>
+      </div>
+      <a href="https://sameermaurya29.github.io/BloomingPetals/" target="_blank" rel="noopener noreferrer" class="proj-btn rv">
+        View Live
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M7 17L17 7M7 7h10v10"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="hr-div"></div>
+
+<!-- PROFILES -->
+<section class="panel" id="profiles">
+  <div class="chapter-label">03 — Profiles</div>
+  <div class="prof-header rv">
+    <h2 class="prof-big">Find me<br/>on the <span class="ital">web.</span></h2>
+  </div>
+  <div class="prof-grid">
+
+    <a href="https://github.com/SameerMaurya29" target="_blank" rel="noopener noreferrer" class="prof-card rv">
+      <div class="prof-inner">
+        <div class="pc-top">
+          <div class="pc-icon-wrap">
+            <div class="pc-icon">⌨️</div>
+          </div>
+          <div class="pc-arrow">↗</div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-name">GitHub</div>
+          <div class="pc-handle">@SameerMaurya29</div>
+          <div class="pc-line"></div>
+          <p class="pc-copy">Code, experiments, shipped ideas, and the work behind the screen.</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="https://leetcode.com/u/SameerMaurya29/" target="_blank" rel="noopener noreferrer" class="prof-card rv">
+      <div class="prof-inner">
+        <div class="pc-top">
+          <div class="pc-icon-wrap">
+            <div class="pc-icon">🧩</div>
+          </div>
+          <div class="pc-arrow">↗</div>
+        </div>
+        <div class="pc-body">
+          <div class="pc-name">LeetCode</div>
+          <div class="pc-handle">@SameerMaurya29</div>
+          <div class="pc-line"></div>
+          <p class="pc-copy">Problem solving, DSA practice, and the mindset of building logic daily.</p>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<div class="hr-div"></div>
+
+<!-- CONTACT -->
+<section class="panel" id="contact">
+  <div class="chapter-label" style="color:rgba(245,242,236,.4)">04 — Contact</div>
+  <div>
+    <div class="ct-eyebrow rv">Let's build something</div>
+    <h2 class="ct-big rv">Let's<br/>talk.</h2>
+    <p class="ct-sub rv">
+    I'm always open to new projects, collaborations, and conversations about tech. If you have an idea, an opportunity, or just want to say hi — send me an email.  </p>
+   <div class="ct-btns rv">
+  <a href="mailto:sameer.maurya.sot25@pwioi.com?subject=Let's%20work%20together&body=Hi%20Sameer%2C%0A%0AI%20wanted%20to%20connect%20with%20you%20regarding%20..." class="btn btn-light">Email Me </a> 
+  <a href="https://github.com/SameerMaurya29" target="_blank" rel="noopener noreferrer" class="btn btn-light">GitHub </a>
+  <a href="https://leetcode.com/u/SameerMaurya29/" target="_blank" rel="noopener noreferrer" class="btn btn-light">LeetCode </a>
+</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="ft-logo">Sameer.</div>
+  <div class="ft-mid">B.Tech · Developer · Builder · 2026</div>
+  <div class="ft-right">Made with Intention 🖤</div>
+</footer>
+
+<script src="script.js">
+
+</script>
+</body>
+</html>
